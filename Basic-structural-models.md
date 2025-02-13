@@ -12,7 +12,7 @@ it is important to compute the marginal likelihood.
 library(rjd3sts)
 library(rjd3toolkit)
 
-s<-log(retail$BookStores)
+s<-retail$BookStores
 
 # create the model
 bsm<-model()
