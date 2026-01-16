@@ -13,7 +13,7 @@ library(rjd3sts)
 # input
 
 ## series
-s<-rjd3toolkit::retail$BookStores
+s<-rjd3toolkit::Retail$BookStores
 sm<-window(s, end=c(2005,12))
 sq<-rjd3toolkit::aggregate(window(s, start=c(2006,1)), nfreq=4, conversion = "Sum")
 
